@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'GmarketSans';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-sans: 'GmarketSans', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-gmarket: 'GmarketSans', sans-serif;
+
+  /* Custom Colors mirroring user-provided Theme */
+  --color-primary: #3c5500;
+  --color-primary-container: #4f6f00;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #c9f17c;
+  --color-secondary: #536500;
+  --color-secondary-container: #d2ea7a;
+  --color-on-secondary-container: #576a00;
+  --color-secondary-fixed: #d5ed7d;
+  --color-on-secondary-fixed-variant: #3e4c00;
+  --color-tertiary: #485229;
+  --color-tertiary-container: #606a3f;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #dfeab3;
+  --color-tertiary-fixed: #dde8b2;
+  --color-on-tertiary-fixed-variant: #414b23;
+  --color-background: #FAF7EF;
+  --color-on-background: #191c19;
+  --color-surface: #f8faf4;
+  --color-on-surface: #191c19;
+  --color-surface-variant: #e1e3dd;
+  --color-on-surface-variant: #444939;
+  --color-surface-container: #edefe9;
+  --color-surface-container-low: #f2f4ee;
+  --color-surface-container-high: #e7e9e3;
+  --color-surface-container-highest: #e1e3dd;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #747967;
+  --color-outline-variant: #c4c9b4;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF7EF;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom shadow & utilities */
+.organic-shadow {
+  box-shadow: 0px 10px 30px rgba(79, 111, 0, 0.05);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

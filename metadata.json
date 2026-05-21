@@ -1,0 +1,6 @@
+{
+  "name": "씨마스고등학교 급식",
+  "description": "KST(Asia/Seoul) 기준 현재 날짜를 동적으로 반영하는 유연한 급식 모니터링 및 식단 계획, 영양소 계산 어플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
